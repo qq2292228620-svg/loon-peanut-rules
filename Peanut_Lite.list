@@ -1,0 +1,13 @@
+# Name: Peanut (Lite - First-Party Only)
+# Description: Strictly Peanut / Squirrel Labs first-party domains for Loon (zero impact on other apps)
+# Source: Live DNS/TLS/HTTP/WSS verification + peanutprotocol/peanut-ui audit
+# Updated: 2026-12-23
+
+# Covers: peanut.me, www.peanut.me, api.peanut.me (REST + WSS), open.peanut.me,
+#         docs.peanut.me, status.peanut.me, support.peanut.me, split.peanut.me,
+#         assets.peanut.me, staging.peanut.me, api.staging.peanut.me, email.mail.peanut.me
+DOMAIN-SUFFIX,peanut.me
+DOMAIN-SUFFIX,peanut.to
+DOMAIN-SUFFIX,peanutsplit.com
+DOMAIN-SUFFIX,squirrellabs.dev
+DOMAIN,peanut-notes.s3.eu-north-1.amazonaws.com

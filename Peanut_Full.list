@@ -1,0 +1,73 @@
+# Name: Peanut (Full Dependencies)
+# Description: Complete Peanut (peanut.me) domains including push, support chat, feature flags, token metadata, and multi-chain RPCs for Loon
+# Note: Contains shared third-party RPC/SDK domains; use Peanut.list or Peanut_Lite.list if you want to avoid routing other apps.
+# Updated: 2026-12-23
+
+# === Peanut First-Party Domains ===
+DOMAIN-SUFFIX,peanut.me
+DOMAIN-SUFFIX,peanut.to
+DOMAIN-SUFFIX,peanutsplit.com
+DOMAIN-SUFFIX,squirrellabs.dev
+DOMAIN,peanut-notes.s3.eu-north-1.amazonaws.com
+
+# === Smart Account / AA Bundler & Paymaster ===
+DOMAIN,rpc.zerodev.app
+
+# === KYC / Identity Verification ===
+DOMAIN-SUFFIX,sumsub.com
+
+# === Fiat On/Off-Ramp, Cross-Chain & Apple Pay Card Provisioning ===
+DOMAIN-SUFFIX,bridge.xyz
+DOMAIN-SUFFIX,manteca.dev
+DOMAIN,mpago.la
+DOMAIN,app.avenia.io
+DOMAIN,api.rhino.fi
+DOMAIN-SUFFIX,meawallet.com
+
+# === ENS Resolution, GeoIP Fallback & Native iOS OTA Updates ===
+DOMAIN,api.justaname.id
+DOMAIN,ipapi.co
+DOMAIN-SUFFIX,capgo.app
+
+# === Push Notifications & In-App Support Chat ===
+DOMAIN-SUFFIX,onesignal.com
+DOMAIN-SUFFIX,crisp.chat
+
+# === Feature Flags, Analytics, Error Reporting & Surveys ===
+DOMAIN,eu.i.posthog.com
+DOMAIN,eu-assets.i.posthog.com
+DOMAIN-SUFFIX,ingest.us.sentry.io
+DOMAIN-SUFFIX,ingest.sentry.io
+DOMAIN-SUFFIX,typeform.com
+
+# === Token Prices & Asset Metadata ===
+DOMAIN,api.coingecko.com
+DOMAIN,assets.coingecko.com
+DOMAIN,coin-images.coingecko.com
+
+# === Blockchain RPC Endpoints (Arbitrum One default + Multi-chain) ===
+DOMAIN-SUFFIX,arbitrum.io
+DOMAIN-SUFFIX,publicnode.com
+DOMAIN-SUFFIX,core.chainstack.com
+DOMAIN-SUFFIX,g.alchemy.com
+DOMAIN-SUFFIX,drpc.org
+DOMAIN-SUFFIX,rpc.thirdweb.com
+DOMAIN,rpc.ankr.com
+DOMAIN,mainnet.base.org
+DOMAIN,mainnet.optimism.io
+DOMAIN,polygon-rpc.com
+DOMAIN,rpc.linea.build
+DOMAIN,rpc.scroll.io
+DOMAIN,bsc-dataseed.bnbchain.org
+DOMAIN,eth.merkle.io
+DOMAIN,rpc.gnosischain.com
+DOMAIN,forno.celo.org
+DOMAIN,api.avax.network
+DOMAIN,rpc.hyperliquid.xyz
+DOMAIN,rpc-gel.inkonchain.com
+DOMAIN,rpc-qnd.inkonchain.com
+DOMAIN,rpc.katana.network
+DOMAIN,rpc.mantle.xyz
+DOMAIN,rpc.plasma.to
+DOMAIN,rpc.stable.xyz
+DOMAIN,public-en.node.kaia.io
