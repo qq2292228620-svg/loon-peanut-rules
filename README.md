@@ -8,9 +8,9 @@
 
 | 文件 | 定位 | 说明 |
 | --- | --- | --- |
-| `Peanut.list` | **推荐主力版** | 包含 Peanut 全部自有域名 + 登录/Passkey、智能账户 (`ZeroDev`)、KYC (`Sumsub`)、法币出入金/绑卡 (`Bridge`/`Manteca`/`Avenia`/`Rhino`/`MeaWallet`)、ENS、GeoIP 回退与 iOS OTA 热更新 (`Capgo`) |
+| `Peanut.list` | **推荐主力版** | 包含 Peanut 全部自有域名 + 登录/Passkey、智能账户 (`ZeroDev`)、法币出入金/跨链 (`Bridge`/`Manteca`/`Avenia`/`Rhino`)、ENS、GeoIP 回退与热更新 (`Capgo`)；**不含 KYC (`Sumsub`)、Apple Pay 绑卡 (`MeaWallet`) 及任何 Apple 域名** |
 | `Peanut_Lite.list` | **纯净自有版** | 仅包含 Peanut / Squirrel Labs 自有域名与 S3 附件桶，零误伤其他 App |
-| `Peanut_Full.list` | **完整全量版** | 在主力版基础上增加推送 (`OneSignal`)、客服 (`Crisp`)、特性开关/崩溃上报 (`PostHog`/`Sentry`)、币价 (`CoinGecko`) 及所有实测存活的多链 RPC 节点 |
+| `Peanut_Full.list` | **完整全量版** | 在主力版基础上增加 KYC (`Sumsub`)、Apple Pay 绑卡 (`MeaWallet`)、推送 (`OneSignal`)、客服 (`Crisp`)、特性开关/崩溃上报 (`PostHog`/`Sentry`)、币价 (`CoinGecko`) 及所有实测存活的多链 RPC 节点 |
 
 ## 核心域名实测结果（2026-12-23）
 
