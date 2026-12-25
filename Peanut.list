@@ -1,5 +1,5 @@
 # Name: Peanut (Recommended Core)
-# Description: Peanut (peanut.me) iOS/Web App core domains + wallet/fiat/cross-chain/ENS/GeoIP/OTA dependencies for Loon (excludes KYC, Apple Pay provisioning, and Apple domains)
+# Description: Peanut (peanut.me) iOS/Web App core domains + wallet/fiat/cross-chain/ENS/OTA dependencies for Loon (excludes KYC, Apple Pay provisioning, global GeoIP, and Apple domains)
 # Source: Live DNS/TLS/HTTP/WSS verification + peanutprotocol/peanut-ui (iOS Capacitor & Next.js) audit
 # Updated: 2026-12-23
 
@@ -23,7 +23,6 @@ DOMAIN,mpago.la
 DOMAIN,app.avenia.io
 DOMAIN,api.rhino.fi
 
-# === ENS Resolution, GeoIP Fallback & App OTA Updates ===
+# === ENS Resolution & App OTA Updates ===
 DOMAIN,api.justaname.id
-DOMAIN,ipapi.co
 DOMAIN-SUFFIX,capgo.app
